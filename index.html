@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MTB Börnsen</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+
+body{
+font-family:'Orbitron',sans-serif;
+background:black;
+color:white;
+overflow-x:hidden;
+scroll-behavior:smooth;
+}
+
+video{
+position:fixed;
+right:0;
+bottom:0;
+min-width:100%;
+min-height:100%;
+z-index:-1;
+filter:brightness(35%);
+}
+
+header{
+text-align:center;
+padding:120px 20px;
+}
+
+h1{
+font-size:60px;
+color:#00ffcc;
+text-shadow:0 0 20px #00ffcc;
+animation:glow 2s infinite alternate;
+}
+
+@keyframes glow{
+from{text-shadow:0 0 10px #00ffcc;}
+to{text-shadow:0 0 40px #00ffcc;}
+}
+
+.section{
+padding:80px 20px;
+text-align:center;
+background:rgba(0,0,0,0.7);
+margin:40px 0;
+}
+
+.button{
+display:inline-block;
+padding:15px 30px;
+margin:10px;
+background:#00ffcc;
+color:black;
+font-weight:bold;
+border-radius:50px;
+text-decoration:none;
+transition:0.3s;
+}
+
+.button:hover{
+background:#00ccaa;
+transform:scale(1.1);
+}
+
+footer{
+padding:30px;
+background:black;
+text-align:center;
+}
+
+#countdown{
+font-size:28px;
+margin-top:20px;
+}
+</style>
+</head>
+
+<body>
+
+<video autoplay muted loop>
+<source src="https://cdn.coverr.co/videos/coverr-mountain-bike-ride-5175/1080p.mp4" type="video/mp4">
+</video>
+
+<header>
+<h1>🚵 MTB BÖRNSEN</h1>
+<p>Börnsen | Escheburg | Hamburg</p>
+<a href="#ueber" class="button">Zur Website</a>
+</header>
+
+<div id="ueber" class="section">
+<h2>🔥 Über uns</h2>
+<p>Wir sind MTB aus Börnsen.  
+Wir fahren Trails, springen Jumps und trainieren am MTB Platz in Hamburg.</p>
+</div>
+
+<div class="section">
+<h2>📸 Folge uns</h2>
+<a class="button" href="https://instagram.com/mtb_boernsen" target="_blank">Instagram</a>
+<a class="button" href="https://youtube.com/@mtb_boernsen" target="_blank">YouTube</a>
+</div>
+
+<div class="section">
+<h2>⏳ Nächste Tour</h2>
+<p>14.04.2026</p>
+<div id="countdown"></div>
+</div>
+
+<footer>
+© 2026 MTB Börnsen – Alle Rechte vorbehalten
+</footer>
+
+<script>
+var countDownDate=new Date("Apr 14, 2026 15:00:00").getTime();
+var x=setInterval(function(){
+var now=new Date().getTime();
+var distance=countDownDate-now;
+var days=Math.floor(distance/(1000*60*60*24));
+var hours=Math.floor((distance%(1000*60*60*24))/(1000*60*60));
+var minutes=Math.floor((distance%(1000*60*60))/(1000*60));
+document.getElementById("countdown").innerHTML=
+days+" Tage "+hours+" Stunden "+minutes+" Minuten";
+},1000);
+</script>
+
+</body>
+</html>
+
+Matis Brunner
